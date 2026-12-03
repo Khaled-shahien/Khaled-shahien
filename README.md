@@ -69,7 +69,7 @@ final khaled = Developer(
 
 <div align="center">
 
-| 9 public Flutter apps | 1,797 automated tests | CI on all 9 | MIT licensed |
+| 9 public Flutter apps | 1,801 automated tests | CI on all 9 | MIT licensed |
 |:---:|:---:|:---:|:---:|
 | Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 9 apps | format, analyze and test via GitHub Actions | 8 of 9 apps |
 
@@ -88,7 +88,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Masrofy_App">💰 Masrofy</a> <sub>· main project</sub></h3>
       Privacy-first personal finance app. Track income and expenses across wallets, set monthly budgets, review reports and charts, export to Excel/PDF, and keep recoverable local backups, all without an account or remote server.
       <br /><br />
-      <code>BLoC / Cubit</code> <code>Layered architecture</code> <code>Hive</code> <code>Secure storage</code> <code>Arabic / English</code> <code>361 tests</code>
+      <code>BLoC / Cubit</code> <code>Layered architecture</code> <code>Hive</code> <code>Secure storage</code> <code>Arabic / English</code> <code>365 tests</code>
     </td>
   </tr>
   <tr>
