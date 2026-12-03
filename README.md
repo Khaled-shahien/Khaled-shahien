@@ -69,9 +69,9 @@ final khaled = Developer(
 
 <div align="center">
 
-| 9 public Flutter apps | 1,772 automated tests | CI on all 9 | MIT licensed |
+| 9 public Flutter apps | 1,797 automated tests | CI on all 9 | MIT licensed |
 |:---:|:---:|:---:|:---:|
-| Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across 8 apps | format, analyze and test via GitHub Actions | 8 of 9 apps |
+| Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 9 apps | format, analyze and test via GitHub Actions | 8 of 9 apps |
 
 <sub>Test counts were measured by running each suite on Flutter 3.47.9 in December 2026.</sub>
 
@@ -143,7 +143,7 @@ final khaled = Developer(
 
 | Project | Description |
 | --- | --- |
-| [Shopping App](https://github.com/Khaled-shahien/Shopping_App) | Shopping app with BLoC, Firebase authentication, Firestore, favorites and cart flows |
+| [Shopping App](https://github.com/Khaled-shahien/Shopping_App) | Shopping app with BLoC, Firebase authentication, Firestore, favorites and cart flows, plus 25 unit tests |
 | [To-Do List App](https://github.com/Khaled-shahien/To_Do_List_App) | Focused task app with responsive UI and widget tests |
 | [Image Viewer App](https://github.com/Khaled-shahien/Image_Viewer_App) | Image gallery with full-screen swipe navigation, tests and CI |
 | [Stopwatch App](https://github.com/Khaled-shahien/Stopwatch_App) | Stopwatch with start, pause and reset controls and widget tests |
