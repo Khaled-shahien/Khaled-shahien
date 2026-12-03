@@ -2,7 +2,10 @@
 
 <img src="assets/banner.svg" width="100%" alt="Khaled Shahien — Flutter Developer" />
 
-<a href="#featured-projects"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=13B9FD&center=true&vCenter=true&width=620&lines=I+build+Flutter+apps+for+Android+%26+iOS;Firebase+%E2%80%A2+REST+APIs+%E2%80%A2+BLoC+%2F+Cubit;Arabic+%2F+English+apps+with+full+RTL+support;Clean%2C+tested%2C+maintainable+code" alt="Typing intro" /></a>
+<p>
+  <b>I build Flutter apps for Android &amp; iOS</b><br/>
+  Firebase • REST APIs • BLoC / Cubit · Arabic / English with full RTL · Clean, tested, maintainable code
+</p>
 
 <p>
   <a href="https://www.upwork.com/freelancers/~01cd6a34a0fb62ad73"><img src="https://img.shields.io/badge/Hire_me_on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
