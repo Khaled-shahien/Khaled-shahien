@@ -4,7 +4,7 @@
 
 <p>
   <b>I build Flutter apps for Android &amp; iOS</b><br/>
-  Firebase • REST APIs • BLoC / Cubit · Arabic / English with full RTL · Clean, tested, maintainable code
+  Firebase · REST APIs · BLoC / Cubit · Arabic / English with full RTL · Clean, tested, maintainable code
 </p>
 
 <p>
