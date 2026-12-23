@@ -72,7 +72,7 @@ final khaled = Developer(
 
 <div align="center">
 
-| 10 public Flutter apps | 2,240 automated tests | CI on all 10 | MIT licensed |
+| 10 public Flutter apps | 2,248 automated tests | CI on all 10 | MIT licensed |
 |:---:|:---:|:---:|:---:|
 | Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 10 apps | format, analyze and test via GitHub Actions | 9 of 10 apps |
 
@@ -124,7 +124,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Quran_App">🕌 Sakina</a></h3>
       Islamic companion app: Quran reading, prayer times, adhkar and duas, hadith, tasbih counter, khatma tracking, and scheduled local reminders.
       <br /><br />
-      <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,183 tests</code>
+      <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,191 tests</code>
     </td>
   </tr>
   <tr>
