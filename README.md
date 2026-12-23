@@ -72,7 +72,7 @@ final khaled = Developer(
 
 <div align="center">
 
-| 9 public Flutter apps | 1,801 automated tests | CI on all 9 | MIT licensed |
+| 9 public Flutter apps | 1,999 automated tests | CI on all 9 | MIT licensed |
 |:---:|:---:|:---:|:---:|
 | Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 9 apps | format, analyze and test via GitHub Actions | 8 of 9 apps |
 
@@ -91,7 +91,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Masrofy_App">💰 Masrofy</a> <sub>· main project</sub></h3>
       Privacy-first personal finance app. Track income and expenses across wallets, set monthly budgets, review reports and charts, export to Excel/PDF, and keep recoverable local backups, all without an account or remote server.
       <br /><br />
-      <code>BLoC / Cubit</code> <code>Layered architecture</code> <code>Hive</code> <code>Secure storage</code> <code>Arabic / English</code> <code>365 tests</code>
+      <code>BLoC / Cubit</code> <code>Layered architecture</code> <code>Hive</code> <code>Secure storage</code> <code>Arabic / English</code> <code>416 tests</code>
     </td>
   </tr>
   <tr>
@@ -113,7 +113,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Rahhala_App">🧭 Rahhala</a></h3>
       Travel companion app for discovering places in Egypt. AI-assisted trip recommendations, search by image, nearby places, trip planning and saved trips.
       <br /><br />
-      <code>Cubit</code> <code>Feature-first</code> <code>Dio</code> <code>GoRouter</code> <code>Secure token storage</code> <code>AR / EN</code> <code>Light / Dark</code> <code>121 tests</code>
+      <code>Cubit</code> <code>Feature-first</code> <code>Dio</code> <code>GoRouter</code> <code>Secure token storage</code> <code>AR / EN</code> <code>Light / Dark</code> <code>125 tests</code>
     </td>
   </tr>
   <tr>
@@ -124,7 +124,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Quran_App">🕌 Sakina</a></h3>
       Islamic companion app: Quran reading, prayer times, adhkar and duas, hadith, tasbih counter, khatma tracking, and scheduled local reminders.
       <br /><br />
-      <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,100 tests</code>
+      <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,183 tests</code>
     </td>
   </tr>
   <tr>
@@ -135,7 +135,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Book_App">📚 Book App</a></h3>
       Book discovery app built on the Google Books API, with category browsing, search, book details, and account flows.
       <br /><br />
-      <code>GetX</code> <code>Dio</code> <code>Google Books API</code> <code>Firebase Auth</code> <code>41 tests</code>
+      <code>GetX</code> <code>Dio</code> <code>Google Books API</code> <code>Firebase Auth</code> <code>52 tests</code>
     </td>
   </tr>
 </table>
@@ -146,7 +146,7 @@ final khaled = Developer(
 
 | Project | Description |
 | --- | --- |
-| [Shopping App](https://github.com/Khaled-shahien/Shopping_App) | Shopping app with BLoC, Firebase authentication, Firestore, favorites and cart flows, plus 25 unit tests |
+| [Shopping App](https://github.com/Khaled-shahien/Shopping_App) | Shopping app with BLoC, Firebase authentication, Firestore, favorites and cart flows, plus 53 unit and widget tests |
 | [To-Do List App](https://github.com/Khaled-shahien/To_Do_List_App) | Focused task app with responsive UI and widget tests |
 | [Image Viewer App](https://github.com/Khaled-shahien/Image_Viewer_App) | Image gallery with full-screen swipe navigation, tests and CI |
 | [Stopwatch App](https://github.com/Khaled-shahien/Stopwatch_App) | Stopwatch with start, pause and reset controls and widget tests |
