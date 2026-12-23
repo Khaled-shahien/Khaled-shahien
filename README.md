@@ -72,7 +72,7 @@ final khaled = Developer(
 
 <div align="center">
 
-| 10 public Flutter apps | 2,227 automated tests | CI on all 10 | MIT licensed |
+| 10 public Flutter apps | 2,240 automated tests | CI on all 10 | MIT licensed |
 |:---:|:---:|:---:|:---:|
 | Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 10 apps | format, analyze and test via GitHub Actions | 9 of 10 apps |
 
@@ -113,7 +113,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Rahhala_App">🧭 Rahhala</a></h3>
       Travel companion app for discovering places in Egypt. AI-assisted trip recommendations, search by image, nearby places, trip planning and saved trips.
       <br /><br />
-      <code>Cubit</code> <code>Feature-first</code> <code>Dio</code> <code>GoRouter</code> <code>Secure token storage</code> <code>AR / EN</code> <code>Light / Dark</code> <code>125 tests</code>
+      <code>Cubit</code> <code>Feature-first</code> <code>Dio</code> <code>GoRouter</code> <code>Secure token storage</code> <code>AR / EN</code> <code>Light / Dark</code> <code>133 tests</code>
     </td>
   </tr>
   <tr>
@@ -135,7 +135,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Chat_App">💬 Chat App</a></h3>
       Real-time messaging app for Android with direct and group chats, photos, voice notes, presence, typing indicators, delivery and read receipts, and push notifications. Security rules check every database write.
       <br /><br />
-      <code>Riverpod</code> <code>Firestore</code> <code>Realtime Database</code> <code>FCM</code> <code>Supabase Edge Functions</code> <code>go_router</code> <code>228 tests</code>
+      <code>Riverpod</code> <code>Firestore</code> <code>Realtime Database</code> <code>FCM</code> <code>Supabase Edge Functions</code> <code>go_router</code> <code>233 tests</code>
     </td>
   </tr>
   <tr>
