@@ -72,9 +72,9 @@ final khaled = Developer(
 
 <div align="center">
 
-| 9 public Flutter apps | 1,999 automated tests | CI on all 9 | MIT licensed |
+| 10 public Flutter apps | 2,227 automated tests | CI on all 10 | MIT licensed |
 |:---:|:---:|:---:|:---:|
-| Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 9 apps | format, analyze and test via GitHub Actions | 8 of 9 apps |
+| Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 10 apps | format, analyze and test via GitHub Actions | 9 of 10 apps |
 
 <sub>Test counts were measured by running each suite on Flutter 3.47.9 in December 2026.</sub>
 
@@ -125,6 +125,17 @@ final khaled = Developer(
       Islamic companion app: Quran reading, prayer times, adhkar and duas, hadith, tasbih counter, khatma tracking, and scheduled local reminders.
       <br /><br />
       <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,183 tests</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center">
+      <a href="https://github.com/Khaled-shahien/Chat_App"><img src="assets/logos/chat_app.svg" width="150" alt="Chat App" /></a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/Khaled-shahien/Chat_App">💬 Chat App</a></h3>
+      Real-time messaging app for Android with direct and group chats, photos, voice notes, presence, typing indicators, delivery and read receipts, and push notifications. Security rules check every database write.
+      <br /><br />
+      <code>Riverpod</code> <code>Firestore</code> <code>Realtime Database</code> <code>FCM</code> <code>Supabase Edge Functions</code> <code>go_router</code> <code>228 tests</code>
     </td>
   </tr>
   <tr>
