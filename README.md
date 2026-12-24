@@ -10,6 +10,8 @@
 <p>
   <a href="https://www.upwork.com/freelancers/~01cd6a34a0fb62ad73"><img src="https://img.shields.io/badge/Hire_me_on-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
   <a href="https://www.linkedin.com/in/khaled-shahien/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://khaled-shahien.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-13B9FD?style=for-the-badge&logo=flutter&logoColor=white" alt="Portfolio website" /></a>
+  <a href="https://play.google.com/store/apps/details?id=io.github.khaledshahien.sakina"><img src="https://img.shields.io/badge/Google_Play-Sakina-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Sakina on Google Play" /></a>
   <a href="mailto:shahienk856@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -121,7 +123,7 @@ final khaled = Developer(
       <a href="https://github.com/Khaled-shahien/Quran_App"><img src="https://raw.githubusercontent.com/Khaled-shahien/Quran_App/main/assets/images/sakina.png" width="150" alt="Sakina" /></a>
     </td>
     <td>
-      <h3><a href="https://github.com/Khaled-shahien/Quran_App">🕌 Sakina</a></h3>
+      <h3><a href="https://github.com/Khaled-shahien/Quran_App">🕌 Sakina</a> <sub>· <a href="https://play.google.com/store/apps/details?id=io.github.khaledshahien.sakina">live on Google Play</a></sub></h3>
       Islamic companion app: Quran reading, prayer times, adhkar and duas, hadith, tasbih counter, khatma tracking, and scheduled local reminders.
       <br /><br />
       <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,191 tests</code>
