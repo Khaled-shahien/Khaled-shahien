@@ -59,12 +59,14 @@ final khaled = Developer(
 
 ![BLoC](https://img.shields.io/badge/BLoC_%2F_Cubit-13B9FD?style=flat-square)
 ![Provider](https://img.shields.io/badge/Provider-02569B?style=flat-square)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=flat-square)
 ![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=flat-square)
 ![go_router](https://img.shields.io/badge/go__router-0175C2?style=flat-square)
 ![get_it](https://img.shields.io/badge/get__it-555555?style=flat-square)
 ![Dio](https://img.shields.io/badge/Dio_%2F_Retrofit-0D9488?style=flat-square)
 ![Hive](https://img.shields.io/badge/Hive-F59E0B?style=flat-square)
 ![Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-1F2937?style=flat-square)
 ![Testing](https://img.shields.io/badge/Unit_%26_Widget_Tests-16A34A?style=flat-square)
 
@@ -74,9 +76,9 @@ final khaled = Developer(
 
 <div align="center">
 
-| 10 public Flutter apps | 2,248 automated tests | CI on all 10 | MIT licensed |
+| 10 public Flutter apps | 3,296 automated tests | CI on all 10 | MIT licensed |
 |:---:|:---:|:---:|:---:|
-| Android and iOS, from focused exercises to full products | unit, widget, golden and integration tests across all 10 apps | format, analyze and test via GitHub Actions | 9 of 10 apps |
+| Android and iOS, from small tools to full products | unit, widget and golden tests; the security rules have their own on top | format, analyze and test via GitHub Actions | 9 of 10 apps |
 
 <sub>Test counts were measured by running each suite on Flutter 3.47.9 in December 2026.</sub>
 
@@ -86,91 +88,86 @@ final khaled = Developer(
 
 <table>
   <tr>
-    <td width="190" align="center">
-      <a href="https://github.com/Khaled-shahien/Masrofy_App"><img src="https://raw.githubusercontent.com/Khaled-shahien/Masrofy_App/main/assets/images/branding/masrofy_splash_logo.png" width="150" alt="Masrofy" /></a>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Masrofy_App"><img src="assets/projects/masrofy.webp" width="100%" alt="Masrofy: three screens of the app" /></a>
       <h3><a href="https://github.com/Khaled-shahien/Masrofy_App">💰 Masrofy</a> <sub>· main project</sub></h3>
-      Privacy-first personal finance app. Track income and expenses across wallets, set monthly budgets, review reports and charts, export to Excel/PDF, and keep recoverable local backups, all without an account or remote server.
+      Privacy-first money tracker for Egypt, in Arabic and English. It says what is safe to spend today, takes an entry in one line (“coffee 45 cash”), and handles budgets, bills, goals, debts and money circles. No account and no server.
       <br /><br />
-      <code>BLoC / Cubit</code> <code>Layered architecture</code> <code>Hive</code> <code>Secure storage</code> <code>Arabic / English</code> <code>416 tests</code>
+      <code>BLoC / Cubit</code> <code>Hive (encrypted)</code> <code>Biometric lock</code> <code>PDF / Excel</code> <code>535 tests</code>
     </td>
-  </tr>
-  <tr>
-    <td width="190" align="center">
-      <a href="https://github.com/Khaled-shahien/Grocery_App"><img src="https://raw.githubusercontent.com/Khaled-shahien/Grocery_App/main/assets/branding/app_icon.png" width="150" alt="Grocery App" /></a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/Khaled-shahien/Grocery_App">🛒 Grocery App</a></h3>
-      Arabic/English grocery shopping app for Egypt with full RTL. Catalog, debounced search and filters, plus a cart and favorites synced to the user's account with optimistic updates. Includes force-update and maintenance mode via Remote Config, and consent-based crash reporting.
-      <br /><br />
-      <code>BLoC</code> <code>Firebase Auth</code> <code>Firestore</code> <code>Dio / Retrofit</code> <code>go_router</code> <code>get_it</code> <code>145 tests</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="190" align="center">
-      <a href="https://github.com/Khaled-shahien/Rahhala_App"><img src="https://raw.githubusercontent.com/Khaled-shahien/Rahhala_App/main/assets/images/app_icon.png" width="150" alt="Rahhala" /></a>
-    </td>
-    <td>
-      <h3><a href="https://github.com/Khaled-shahien/Rahhala_App">🧭 Rahhala</a></h3>
-      Travel companion app for discovering places in Egypt. AI-assisted trip recommendations, search by image, nearby places, trip planning and saved trips.
-      <br /><br />
-      <code>Cubit</code> <code>Feature-first</code> <code>Dio</code> <code>GoRouter</code> <code>Secure token storage</code> <code>AR / EN</code> <code>Light / Dark</code> <code>133 tests</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="190" align="center">
-      <a href="https://github.com/Khaled-shahien/Quran_App"><img src="https://raw.githubusercontent.com/Khaled-shahien/Quran_App/main/assets/images/sakina.png" width="150" alt="Sakina" /></a>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Quran_App"><img src="assets/projects/sakina.webp" width="100%" alt="Sakina: three screens of the app" /></a>
       <h3><a href="https://github.com/Khaled-shahien/Quran_App">🕌 Sakina</a> <sub>· <a href="https://play.google.com/store/apps/details?id=io.github.khaledshahien.sakina">live on Google Play</a></sub></h3>
-      Islamic companion app: Quran reading, prayer times, adhkar and duas, hadith, tasbih counter, khatma tracking, and scheduled local reminders.
+      Arabic-first Islamic companion: Quran reader, prayer times worked out on the phone, adhkar, hadith, tasbih, khatma tracking and scheduled local reminders.
       <br /><br />
-      <code>Provider</code> <code>go_router</code> <code>REST APIs</code> <code>Local notifications</code> <code>Arabic-first UI</code> <code>1,191 tests</code>
+      <code>Provider</code> <code>go_router</code> <code>WorkManager</code> <code>Local notifications</code> <code>1,191 tests</code>
     </td>
   </tr>
   <tr>
-    <td width="190" align="center">
-      <a href="https://github.com/Khaled-shahien/Chat_App"><img src="assets/logos/chat_app.svg" width="150" alt="Chat App" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Rahhala_App"><img src="assets/projects/rahhala.webp" width="100%" alt="Rahhala: three screens of the app" /></a>
+      <h3><a href="https://github.com/Khaled-shahien/Rahhala_App">🧭 Rahhala</a> <sub>· graduation project</sub></h3>
+      Travel companion in Arabic and English. AI writes a trip day by day, and the plan stays on the phone with a map of each day, spoken guidance and a packing list. Places can be found by a photo.
+      <br /><br />
+      <code>Cubit</code> <code>Dio</code> <code>flutter_map</code> <code>Secure storage</code> <code>411 tests</code>
     </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Grocery_App"><img src="assets/projects/grocery.webp" width="100%" alt="Grocery App: three screens of the app" /></a>
+      <h3><a href="https://github.com/Khaled-shahien/Grocery_App">🛒 Grocery App</a></h3>
+      Shopping list for groceries in Arabic and English. Works without an account and without internet, and syncs through Firestore after signing in. Prices are counted in whole piasters.
+      <br /><br />
+      <code>BLoC</code> <code>Firestore</code> <code>Retrofit</code> <code>Remote Config</code> <code>260 tests + 19 for rules</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Chat_App"><img src="assets/projects/chat.webp" width="100%" alt="Chat App: three screens of the app" /></a>
       <h3><a href="https://github.com/Khaled-shahien/Chat_App">💬 Chat App</a></h3>
-      Real-time messaging app for Android with direct and group chats, photos, voice notes, presence, typing indicators, delivery and read receipts, and push notifications. Security rules check every database write.
+      Direct and group chats with photos, voice notes, mentions, presence, read receipts and push notifications, on free tiers only. Security rules check every database write.
       <br /><br />
-      <code>Riverpod</code> <code>Firestore</code> <code>Realtime Database</code> <code>FCM</code> <code>Supabase Edge Functions</code> <code>go_router</code> <code>233 tests</code>
+      <code>Riverpod</code> <code>Firestore</code> <code>FCM</code> <code>Supabase Edge Functions</code> <code>309 tests + 102 for rules</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Shopping_App"><img src="assets/projects/shopping.webp" width="100%" alt="Shopping App: three screens of the app" /></a>
+      <h3><a href="https://github.com/Khaled-shahien/Shopping_App">👗 Shopping App</a></h3>
+      Fashion storefront that opens without an account. The bag, favorites and sizes are still there tomorrow and follow the account to the next phone. Orders are a demonstration.
+      <br /><br />
+      <code>Cubit</code> <code>Firebase Auth</code> <code>Firestore</code> <code>go_router</code> <code>166 tests + 10 for rules</code>
     </td>
   </tr>
   <tr>
-    <td width="190" align="center">
-      <a href="https://github.com/Khaled-shahien/Book_App"><img src="assets/logos/book_app.svg" width="150" alt="Book App" /></a>
-    </td>
-    <td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Book_App"><img src="assets/projects/book.webp" width="100%" alt="Book App: three screens of the app" /></a>
       <h3><a href="https://github.com/Khaled-shahien/Book_App">📚 Book App</a></h3>
-      Book discovery app built on the Google Books API, with category browsing, search, book details, and account flows.
+      Reading companion on Open Library: find a book, keep the page, a note and a goal for the year. Works offline, and an account is optional.
       <br /><br />
-      <code>GetX</code> <code>Dio</code> <code>Google Books API</code> <code>Firebase Auth</code> <code>52 tests</code>
+      <code>GetX</code> <code>Dio</code> <code>Open Library API</code> <code>Firebase</code> <code>207 tests + 9 for rules</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Khaled-shahien/Windows_Repair_Tool_Pro"><img src="assets/projects/winrtp.webp" width="100%" alt="Windows Repair Tool Pro: two windows of the app" /></a>
+      <h3><a href="https://github.com/Khaled-shahien/Windows_Repair_Tool_Pro">🪟 Windows Repair Tool Pro</a> <sub>· desktop</sub></h3>
+      173 repair, cleanup, driver and laptop test tools in one Arabic / English window and one portable exe. It asks before it changes something, and changes can be put back.
+      <br /><br />
+      <code>PowerShell</code> <code>WPF</code> <code>Pester</code> <code>407 Pester tests</code>
     </td>
   </tr>
 </table>
 
-<details>
-<summary><b>More projects</b></summary>
-<br />
+### Small apps, finished properly
 
-| Project | Description |
-| --- | --- |
-| [Shopping App](https://github.com/Khaled-shahien/Shopping_App) | Shopping app with BLoC, Firebase authentication, Firestore, favorites and cart flows, plus 53 unit and widget tests |
-| [To-Do List App](https://github.com/Khaled-shahien/To_Do_List_App) | Focused task app with responsive UI and widget tests |
-| [Image Viewer App](https://github.com/Khaled-shahien/Image_Viewer_App) | Image gallery with full-screen swipe navigation, tests and CI |
-| [Stopwatch App](https://github.com/Khaled-shahien/Stopwatch_App) | Stopwatch with start, pause and reset controls and widget tests |
+<img src="assets/projects/small.webp" width="420" alt="One screen each of the to-do list, the stopwatch and the image viewer" />
 
-</details>
+| App | What it does | Tests |
+| --- | --- | ---: |
+| [To-Do List](https://github.com/Khaled-shahien/To_Do_List_App) | Tasks with a day, several in a row, and one undo for everything deleted | 88 |
+| [Stopwatch](https://github.com/Khaled-shahien/Stopwatch_App) | Keeps counting while the phone sleeps, the app is closed or the phone restarts | 54 |
+| [Image Viewer](https://github.com/Khaled-shahien/Image_Viewer_App) | Your own photos full screen, with zoom and a slideshow, and no internet access | 75 |
 
 ## 🧠 How I work
 
 - **Structure first.** Feature-first folders, a clear split between UI, logic and data, and dependency injection.
 - **Every state handled.** Loading, empty, error and success states are designed, not left as an afterthought.
-- **Tested where it counts.** Unit and widget tests around business logic and critical flows.
+- **Tested where it counts.** Unit and widget tests around business logic and critical flows, and tests that try to break the security rules.
 - **Transparent communication.** Written progress updates and short demo videos so you always know where the project stands.
 
 ## 🤝 Let's work together
