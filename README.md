@@ -132,7 +132,7 @@ final khaled = Developer(
       <h3><a href="https://github.com/Khaled-shahien/Shopping_App">👗 Shopping App</a></h3>
       Fashion storefront that opens without an account. The bag, favorites and sizes are still there tomorrow and follow the account to the next phone. Orders are a demonstration.
       <br /><br />
-      <code>Cubit</code> <code>Firebase Auth</code> <code>Firestore</code> <code>go_router</code> <code>166 tests + 10 for rules</code>
+      <code>Cubit</code> <code>Firebase Auth</code> <code>Firestore</code> <code>166 tests + 10 for rules</code>
     </td>
   </tr>
   <tr>
